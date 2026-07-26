@@ -1,0 +1,59 @@
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 800;
+}
+
+body{
+    background-color: blueviolet;
+}
+
+.box{
+    background-image: linear-gradient(rgb(136, 255, 0), pink);
+    width: 500px;
+    height: 500px;
+    border-radius: 45px;
+    margin-top: 100px;
+    margin-left: 500px;
+}
+
+#ho{
+    padding-top: 150px;
+    padding-left: 160px;
+    font-size: 25px;
+}
+
+#ha{
+    padding-left: 160px;
+    font-size: 25px;
+}
+
+#username{
+    margin-left: 125px;
+    padding-right: 50px;
+    padding-left: 50px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#password{
+    margin-left: 125px;
+    padding-right: 50px;
+    padding-left: 50px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#Submit{
+    margin-left: 165px;
+    padding-right: 50px;
+    padding-left: 50px;
+    margin-top: 45px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    background-color: palegreen;
+    border-radius: 15px;
+    border-color: palegreen;
+    border-style: none;
+    color: azur
+}
+
